@@ -622,6 +622,35 @@ body{top:0!important;position:static!important}
 #dive.flat,#dive.flat .pin{height:auto;position:static}#dive.flat canvas{display:none}#dive.flat #intro,#dive.flat #inside{position:static;visibility:visible!important;opacity:1!important;padding:60px 20px}#dive.flat #words{opacity:1!important;transform:none!important}
 </style>
 <style>
+/* shortcut pills under the chat box */
+#words #quick{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+#quick a,#quick button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:0;border-radius:0;background:#141414;color:#a6a6a6;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));box-shadow:inset 3px 0 0 #6a6a6a;font:500 15px Geist,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:color .2s,background .2s,box-shadow .2s}
+#quick [hidden]{display:none}
+#quick a:hover,#quick button:hover{color:#fff;background:#222;box-shadow:inset 3px 0 0 #fff}
+#quick a:focus-visible,#quick button:focus-visible{outline:2px solid #fff;outline-offset:-5px}
+@media (max-width:600px){#words #quick{gap:8px;margin-top:16px}#quick a,#quick button{min-height:38px;padding:0 13px;font-size:13px}}
+#dive:not(.flat) #words.up>#quick{transition-delay:.34s}
+
+/* hero: headline first, one support line, then detail and actions */
+.hero .wrap h1{margin:0;text-wrap:balance}
+.hero .wrap .lead{margin:20px auto 0;font:400 clamp(17px,1.7vw,23px)/1.4 Geist,system-ui,sans-serif;color:#fff;text-wrap:balance}
+.hero .wrap .sub{margin:12px auto 0;max-width:62ch;font-size:clamp(14px,1.1vw,16px);line-height:1.65;color:#9a9a9a;text-wrap:balance}
+.hero .wrap .cta{margin-top:36px;gap:12px}
+.hero .wrap .cta .pill{border:0;border-radius:0;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));box-shadow:none}
+.hero .wrap .cta .pill.ghost{background:#1a1a1a;box-shadow:inset 3px 0 0 #6a6a6a}
+.hero .wrap .cta .pill.ghost:hover{background:#262626;box-shadow:inset 3px 0 0 #fff}
+.hero .wrap .cta .pill:focus-visible{outline:2px solid #8fb0ff;outline-offset:-5px}
+
+/* phones and narrow windows: lighter hero */
+@media (max-width:760px){
+.hero .wrap h1{font-size:clamp(24px,7vw,36px);line-height:1.25}
+.hero .wrap .lead{margin-top:14px;font-size:13px;letter-spacing:.04em;color:#cfcfcf}
+.hero .wrap .sub{margin-top:10px;max-width:34ch;font-size:13.5px;line-height:1.6;color:#8c8c8c}
+.hero .wrap .cta{margin-top:24px;gap:8px;justify-content:center}
+.hero .wrap .cta .pill{flex:0 0 auto;width:auto;min-height:40px;padding:0 14px;font-size:11px;letter-spacing:.03em;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+html body .burger{min-height:36px;padding:0 4px;border:0;border-radius:0;background:none;font-size:11px}
+}
+
 /* chat box rises and fades in when you reach it */
 #dive:not(.flat) #words{opacity:1}
 #dive:not(.flat) #words>*{visibility:hidden;opacity:0;transform:translateY(56px) scale(.96);filter:blur(10px);transition:opacity .5s,transform .5s,filter .5s,visibility 0s .5s}
@@ -630,6 +659,8 @@ body{top:0!important;position:static!important}
 @media (prefers-reduced-motion:reduce){#dive #words>*{transform:none!important;filter:none!important;transition:none!important}}
 </style>
 <style>#words #askh{color:#fff;-webkit-text-fill-color:#fff}</style>
+<style>.hero .eyebrow.tag{display:inline-flex;align-items:center;gap:16px;border:0;background:none;padding:0;font:400 clamp(10px,2.6vw,13px) var(--disp);letter-spacing:.08em;text-transform:none;color:#dfe5f2}.hero .eyebrow.tag::before,.hero .eyebrow.tag::after{content:"";display:block;width:clamp(20px,6vw,72px);height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7))}.hero .eyebrow.tag::after{transform:scaleX(-1)}</style>
+<style>.hero{background:#000}.hero::after{background:radial-gradient(55% 55% at 50% 48%,rgba(0,0,0,.55),transparent 100%),linear-gradient(transparent 85%,#000)}</style>
 </head>
 <body>
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -647,10 +678,11 @@ body{top:0!important;position:static!important}
 
 <main id="main">
 <div id="top" class="hero">
-  <video autoplay muted loop playsinline preload="auto" poster="assets/video/hero.jpg" aria-hidden="true"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+  <video autoplay muted loop playsinline preload="auto" poster="assets/video/stone.jpg" aria-hidden="true"><source src="assets/video/stone.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <span class="eyebrow">Vaelon Space &middot; Est. 2022</span>
+    
     <h1>Engineering what comes next.</h1>
+    <p class="lead">Vaelon Space · Est. 2022</p>
     <p class="sub">A non-profit collective building spacecraft systems and software that keeps deciding well when conditions change fast.</p>
     <div class="cta"><a class="pill" href="#products">Explore products</a><a class="pill ghost" href="#research">Read the research</a></div>
   </div>
@@ -663,7 +695,8 @@ body{top:0!important;position:static!important}
     <div><h3>One standard</h3><p>Both held to the same safety checks, and shared openly as a non-profit.</p></div>
   </div></div>
 <div id="inside"><div id="words"><h2 id="askh">What are we building?</h2>
-<form id="ask"><textarea id="askq" rows="1" aria-label="Ask Orvael" placeholder="Ask Orvael"></textarea><small>Opens in Orvael</small><button aria-label="Send to Orvael">&#8593;</button></form></div></div></div></section>
+<form id="ask"><textarea id="askq" rows="1" aria-label="Ask Orvael" placeholder="Ask Orvael"></textarea><small>Opens in Orvael</small><button aria-label="Send to Orvael">&#8593;</button></form>
+<nav id="quick" aria-label="Shortcuts"><a id="qtalk" href="https://orvael.vaelon.space/" target="_blank" rel="noopener">Talk with Orvael</a><a href="#research">Research</a><a href="https://vaelon.space/resqnet-project.html">ResQNet</a><a href="https://vaelon.space/docs.html">Documentation</a><button type="button" id="qmore" aria-expanded="false">More</button><a class="x" href="https://vaelon.space/company.html" hidden>Company</a><a class="x" href="https://vaelon.space/team.html" hidden>Team</a><a class="x" href="#contact" hidden>Contact us</a></nav></div></div></div></section>
 
 
 
@@ -725,6 +758,45 @@ body{top:0!important;position:static!important}
   <p class="more">Want to join? Write to <a href="mailto:career@vaelon.space">career@vaelon.space</a></p>
 </div></div>
 
+<section id="feed" aria-labelledby="feedh">
+<style>
+#feed{max-width:1200px;margin:0 auto;padding:80px 24px}
+#feed .hd{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+#feed h2{margin:0;font:400 clamp(20px,2.6vw,32px)/1.4 Michroma,Geist,sans-serif;color:#fff}
+#feed p{margin:8px 0 0;font-size:14px;color:#999}
+#feed .nb{display:flex;gap:8px}
+#feed button,#feed li a{border:0;background:#141414;color:#fff;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+#feed button{width:44px;height:44px;font-size:18px;cursor:pointer}
+#feed ul{display:flex;gap:12px;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#feed li{flex:0 0 min(340px,85%);scroll-snap-align:start;display:flex}
+#feed li a{display:flex;flex-direction:column;justify-content:space-between;gap:20px;width:100%;min-height:200px;box-sizing:border-box;padding:22px 24px;text-decoration:none;box-shadow:inset 3px 0 0 #6a6a6a}
+#feed li a:hover{background:#1f1f1f;box-shadow:inset 3px 0 0 #fff}
+#feed b{font:500 16px/1.45 Geist,system-ui,sans-serif}
+#feed small{font-size:12px;line-height:1.6;color:#999}
+#feed :focus-visible{outline:2px solid #8fb0ff;outline-offset:-4px}
+</style>
+<div class="hd"><div><h2 id="feedh">New in software research</h2><p>Latest software engineering preprints on arXiv. Not yet peer reviewed by default, and not Vaelon work.</p></div>
+<div class="nb"><button type="button" data-d="-1" aria-label="Previous papers">&#8592;</button><button type="button" data-d="1" aria-label="Next papers">&#8594;</button></div></div>
+<ul></ul>
+<script>
+(function(){
+var sec=document.getElementById('feed'),ul=sec.querySelector('ul');
+var built=[{"title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback", "url": "https://arxiv.org/abs/2612.39703", "date": "2026-12-24", "authors": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin et al."}, {"title": "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival", "url": "https://arxiv.org/abs/2612.39680", "date": "2026-12-24", "authors": "Prashant Chaudhary"}, {"title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions", "url": "https://arxiv.org/abs/2612.39567", "date": "2026-12-24", "authors": "Nam Huynh, Samiul Mushfik, Egawati Panjei et al."}, {"title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows", "url": "https://arxiv.org/abs/2612.39463", "date": "2026-12-24", "authors": "Nithin Malireddy, Ram Karthik"}, {"title": "Judging the Work and the Measure: How Capstone Project Teams Reason with Productivity Data", "url": "https://arxiv.org/abs/2612.39115", "date": "2026-12-24", "authors": "Vinicius Feitosa Gonçalves, Lourdes Oshiro Igarashi, Guilherme Facco Silva et al."}, {"title": "It takes more than a good leader: What makes a software engineer great to lead?", "url": "https://arxiv.org/abs/2612.39078", "date": "2026-12-24", "authors": "Lourdes Oshiro Igarashi, Vinicius Feitosa Gonçalves, Wagner Rodrigues da Silva et al."}, {"title": "Answer Graders in LLM Math Reasoning Repositories", "url": "https://arxiv.org/abs/2612.39009", "date": "2026-12-24", "authors": "Ehsan Rassekh"}, {"title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software", "url": "https://arxiv.org/abs/2612.38777", "date": "2026-12-24", "authors": "Julien Siebert"}, {"title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?", "url": "https://arxiv.org/abs/2612.38770", "date": "2026-12-24", "authors": "Aayush Garg, Jordi Cabot, Renzo Degiovanni"}, {"title": "How Multidimensional Support Environments Shape Students' Contributions in OSS Summer Programs", "url": "https://arxiv.org/abs/2612.38707", "date": "2026-12-24", "authors": "Xin Tan, Wenyu Deng, Yuxia Zhang et al."}, {"title": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study", "url": "https://arxiv.org/abs/2612.38696", "date": "2026-12-24", "authors": "Ko Hamada, Sota Nakashima, Masanari Kondo et al."}, {"title": "Assessing ML Model and Dataset Sampling Practices against Systematic Review Guidelines", "url": "https://arxiv.org/abs/2612.38640", "date": "2026-12-24", "authors": "Alexandra González, Quim Motger, Xavier Franch et al."}];
+function show(list){
+  if(!Array.isArray(list)||!list.length)return;ul.textContent='';
+  list.forEach(function(p){
+    if(!/^https:\/\/arxiv\.org\//.test(p.url))return;
+    var li=document.createElement('li'),a=document.createElement('a'),t=document.createElement('b'),m=document.createElement('small');
+    a.href=p.url;a.target='_blank';a.rel='noopener';t.textContent=p.title;m.textContent=p.authors+' | '+p.date;
+    a.append(t,m);li.append(a);ul.append(li)});
+}
+show(built);
+fetch('research.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(show).catch(function(){});
+sec.addEventListener('click',function(e){var b=e.target.closest('button');if(b)ul.scrollBy({left:b.dataset.d*ul.clientWidth*.9,behavior:'smooth'})});
+})();
+</script>
+</section>
+
 <section id="contact" class="cpanel">
   <div class="wrap cgrid">
     <div><h2>Work with us.</h2><p class="lead">Write to the collective directly. We read every message and reply from an official Vaelon address.</p>
@@ -750,8 +822,8 @@ body{top:0!important;position:static!important}
       <div><h4>Company</h4><a href="https://vaelon.space/company.html">About</a><a href="https://vaelon.space/team.html">Team</a><a href="https://vaelon.space/company.html#mars">Mars mission</a></div>
       <div><h4>Hardware</h4><a href="vx1-project.html">VX-1 Propulsion</a></div>
       <div><h4>Software</h4><a href="vaelon-guard.html">VaelonGuard</a><a href="resqnet-gen5.html">ResQNet Gen 5</a><a href="https://vaelon.space/resqnet-project.html">ResQNet Gen 4</a><a href="resqnet-gen2.html">ResQNet Gen 2 <em class="free">Free</em></a><a href="orvael.html">Orvael <em class="free">Free</em></a></div>
-      <div><h4>Research</h4><a href="#research">Research tracks</a><a href="https://vaelon.space/docs.html">Technical library</a><a href="https://vaelon.space/docs.html">Documentation</a></div>
-      <div><h4>Contact</h4><a href="#contact">Get in touch</a><a href="mailto:career@vaelon.space">Careers</a><a href="https://www.instagram.com/vaelonspace/">Instagram</a><a href="https://github.com/vaelon-space">GitHub</a><a href="https://x.com/vaelonspace">X</a></div>
+      <div><h4>Research</h4><a href="#research">Research tracks</a><a href="https://vaelon.space/docs.html">Technical library</a></div>
+      <div><h4>Contact</h4><a href="#contact">Get in touch</a><a href="mailto:career@vaelon.space">Careers</a></div>
     </div>
     <p class="legal1">Other sites use the name “Vaelon”. Vaelon Space™ has no link to any of them. We write only from contact@vaelon.space and career@vaelon.space.</p>
     <div class="fbar2"><p>© 2022–2026 Vaelon Space. All rights reserved.</p><details class="lang notranslate" id="lang" translate="no"><summary aria-label="Choose language"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span id="langcur">English</span></summary><ul class="lm"><li><button type="button" data-l="en" lang="en" aria-current="true">English</button></li><li><button type="button" data-l="hi" lang="hi">हिन्दी</button></li><li><button type="button" data-l="pa" lang="pa">ਪੰਜਾਬੀ</button></li><li><button type="button" data-l="ur" lang="ur">اردو</button></li><li><button type="button" data-l="bn" lang="bn">বাংলা</button></li><li><button type="button" data-l="ta" lang="ta">தமிழ்</button></li><li><button type="button" data-l="te" lang="te">తెలుగు</button></li><li><button type="button" data-l="es" lang="es">Español</button></li><li><button type="button" data-l="fr" lang="fr">Français</button></li><li><button type="button" data-l="de" lang="de">Deutsch</button></li><li><button type="button" data-l="pt" lang="pt">Português</button></li><li><button type="button" data-l="it" lang="it">Italiano</button></li><li><button type="button" data-l="nl" lang="nl">Nederlands</button></li><li><button type="button" data-l="ru" lang="ru">Русский</button></li><li><button type="button" data-l="tr" lang="tr">Türkçe</button></li><li><button type="button" data-l="ar" lang="ar">العربية</button></li><li><button type="button" data-l="ja" lang="ja">日本語</button></li><li><button type="button" data-l="ko" lang="ko">한국어</button></li><li><button type="button" data-l="zh-CN" lang="zh-CN">中文（简体）</button></li><li><button type="button" data-l="id" lang="id">Bahasa Indonesia</button></li></ul></details><div id="gt" class="gtbox" aria-hidden="true"></div></div>
@@ -762,6 +834,19 @@ body{top:0!important;position:static!important}
     </div>
   </div>
 </footer>
+<style>
+/* footer: same cut-corner language as the rest of the page */
+html body footer .cols{display:grid;grid-template-columns:minmax(0,2fr) repeat(5,minmax(0,1fr));gap:36px 24px;align-items:start}
+html body footer h4{margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid #262626;font:400 12px/1.4 Michroma,Geist,sans-serif;letter-spacing:.04em;text-transform:none;color:#fff}
+html body footer .cols>div:not(.fb)>a{display:block;width:fit-content;margin:0;padding:7px 0;font-size:14px;line-height:1.4;color:#9a9a9a}
+html body footer .cols>div:not(.fb)>a:hover{color:#fff}
+html body footer .free{margin-left:6px;padding:2px 7px;border:0;border-radius:0;background:#222;font:500 10px/1.5 Geist,sans-serif;font-style:normal;clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px))}
+html body footer .soc2 a,html body footer .lang summary{border:0;border-radius:0;background:#141414;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+html body footer .soc2 a:hover,html body footer .lang summary:hover{background:#262626;color:#fff}
+html body footer a:focus-visible,html body footer summary:focus-visible{outline:2px solid #8fb0ff;outline-offset:-4px}
+html body footer .legal1{margin:40px 0 28px;padding:14px 18px;background:#101010;box-shadow:inset 3px 0 0 #6a6a6a;font-size:13px;line-height:1.6;color:#9a9a9a}
+@media (max-width:900px){html body footer .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}html body footer .fb{grid-column:1/-1}}
+</style>
 
 <script>
 (function(){
@@ -797,19 +882,25 @@ body{top:0!important;position:static!important}
   var CODES='en,hi,pa,ur,bn,ta,te,es,fr,de,pt,it,nl,ru,tr,ar,ja,ko,zh-CN,id';
   window.gtInit=function(){try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false,includedLanguages:CODES},'gt')}catch(e){}if(gtWant)gtApply(gtWant,0)};
   function gtApply(code,n){var c=document.querySelector('select.goog-te-combo');
-    if(!c){if(n<40)setTimeout(function(){gtApply(code,n+1)},150);return}
+    if(!c||c.options.length<2){if(n<100)setTimeout(function(){gtApply(code,n+1)},150);return}
     c.value=code;c.dispatchEvent(new Event('change'))}
+  function gtLoad(){if(gtLoaded)return;gtLoaded=true;var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=gtInit';sc.async=true;sc.onerror=function(){gtLoaded=false;sc.remove();lcur.textContent='Translation unavailable'};document.head.appendChild(sc)}
+  ['pointerenter','focusin','touchstart','click'].forEach(function(t){lg.addEventListener(t,gtLoad,{passive:true})});
   function pick(code,label){
     lg.querySelectorAll('.lm button').forEach(function(x){x.removeAttribute('aria-current')});
     var b=lg.querySelector('[data-l="'+code+'"]');if(b)b.setAttribute('aria-current','true');
     lcur.textContent=label;lg.open=false;gtWant=code;
-    try{localStorage.setItem('vl-lang',code)}catch(e){}
-    if(!gtLoaded){if(code==='en')return;gtLoaded=true;var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=gtInit';sc.async=true;document.head.appendChild(sc)}
-    else gtApply(code,0)}
+    if(code==='en'){ /* English is the original page: clear Google's cookie and reload only if translated */
+      var on=/translated-(ltr|rtl)/.test(document.documentElement.className),h=location.hostname;
+      ['',';domain='+h,';domain=.'+h.split('.').slice(-2).join('.')].forEach(function(d){document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d});
+      if(on)location.reload();return}
+    gtLoad();if(window.google&&google.translate)gtApply(code,0)}
   lg.addEventListener('click',function(e){var b=e.target.closest('.lm button');if(b)pick(b.getAttribute('data-l'),b.textContent)});
   document.addEventListener('click',function(e){if(!lg.contains(e.target))lg.open=false});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')lg.open=false});
-  try{var sv=localStorage.getItem('vl-lang');if(sv&&sv!=='en'){var sb=lg.querySelector('[data-l="'+sv+'"]');if(sb)pick(sv,sb.textContent)}}catch(e){}
+  /* always open in English: forget any earlier choice before Google Translate can reapply it */
+  try{localStorage.removeItem('vl-lang')}catch(e){}
+  ['',';domain='+location.hostname,';domain=.'+location.hostname.split('.').slice(-2).join('.')].forEach(function(d){document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d});
   var pg=document.getElementById('prog');
   function pr(){var d=document.documentElement,mx=d.scrollHeight-innerHeight;pg.style.transform='scaleX('+(mx>0?Math.min(1,scrollY/mx):0)+')'}
   pr();addEventListener('scroll',pr,{passive:true});addEventListener('resize',pr);
@@ -1132,6 +1223,9 @@ function fit(){q.style.height='auto';q.style.height=q.scrollHeight+'px'}
 q.addEventListener('input',fit);
 f.addEventListener('click',function(e){if(!e.target.closest('button'))q.focus()});
 f.addEventListener('submit',function(e){e.preventDefault();go()});
+document.getElementById('qtalk').addEventListener('click',function(e){e.preventDefault();go()});
+var m=document.getElementById('qmore');
+m.addEventListener('click',function(){var open=m.getAttribute('aria-expanded')!=='true';m.setAttribute('aria-expanded',open);m.textContent=open?'Less':'More';[].forEach.call(document.querySelectorAll('#quick .x'),function(a){a.hidden=!open})});
 q.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();go()}});
 })();
 </script>
@@ -1236,5 +1330,21 @@ h.textContent=next();
 setInterval(function(){if(document.hidden)return;h.classList.add('out');setTimeout(function(){h.textContent=next();h.classList.remove('out')},450)},12000);
 })();
 </script>
+<style>
+/* products: heading and all three cards on one screen */
+@media (min-width:900px){
+#products{padding-top:20px;padding-bottom:28px;min-height:0}
+#products .top{margin:0 0 18px;padding-top:0}
+#products .top h2{font-size:clamp(24px,5vh,40px);margin:0}
+#products .feat{height:calc(100svh - var(--nav) - clamp(96px,16vh,130px));min-height:380px;max-height:640px;margin:0;gap:18px}
+#products .side{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:18px;height:100%;min-height:0}
+#products .feat .tile{min-height:0;height:100%;aspect-ratio:auto}
+#products .feat .cap{padding:clamp(14px,3vh,28px)}
+#products .feat .cap h3{font-size:clamp(20px,3.6vh,30px);margin:8px 0 6px}
+#products .feat .big .cap h3{font-size:clamp(28px,5.5vh,46px)}
+#products .feat .cap p{font-size:14px;line-height:1.5;margin:0}
+#products .feat .tag{font-size:10px;padding:4px 10px}
+}
+</style>
 </body>
 </html>
