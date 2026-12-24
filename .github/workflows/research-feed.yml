@@ -1,0 +1,22 @@
+name: Update research feed
+on:
+  schedule: [{cron: "30 2 * * *"}]   # 08:00 IST daily
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update_research.py
+      - run: |
+          git config user.name "research-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add research.json
+          git diff --cached --quiet || (git commit -m "Update research feed" && git push)
+      - name: Ask GitHub Pages to rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "No branch-based Pages site; skipped"
