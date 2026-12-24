@@ -1,74 +1,74 @@
 [
  {
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "url": "https://arxiv.org/abs/2612.39766v1",
+  "date": "2026-12-23",
+  "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al."
+ },
+ {
   "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
-  "url": "https://arxiv.org/abs/2612.39703",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39703v1",
+  "date": "2026-12-23",
   "authors": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin et al."
  },
  {
   "title": "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival",
-  "url": "https://arxiv.org/abs/2612.39680",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39680v1",
+  "date": "2026-12-23",
   "authors": "Prashant Chaudhary"
  },
  {
   "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
-  "url": "https://arxiv.org/abs/2612.39567",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39567v1",
+  "date": "2026-12-23",
   "authors": "Nam Huynh, Samiul Mushfik, Egawati Panjei et al."
  },
  {
   "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
-  "url": "https://arxiv.org/abs/2612.39463",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39463v1",
+  "date": "2026-12-23",
   "authors": "Nithin Malireddy, Ram Karthik"
  },
  {
+  "title": "Coding Agents Can Write Code. Can They Delete It?",
+  "url": "https://arxiv.org/abs/2612.39207v1",
+  "date": "2026-12-23",
+  "authors": "Bowen Qin, Yi Xie"
+ },
+ {
   "title": "Judging the Work and the Measure: How Capstone Project Teams Reason with Productivity Data",
-  "url": "https://arxiv.org/abs/2612.39115",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39115v1",
+  "date": "2026-12-23",
   "authors": "Vinicius Feitosa Gonçalves, Lourdes Oshiro Igarashi, Guilherme Facco Silva et al."
  },
  {
   "title": "It takes more than a good leader: What makes a software engineer great to lead?",
-  "url": "https://arxiv.org/abs/2612.39078",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39078v1",
+  "date": "2026-12-23",
   "authors": "Lourdes Oshiro Igarashi, Vinicius Feitosa Gonçalves, Wagner Rodrigues da Silva et al."
  },
  {
   "title": "Answer Graders in LLM Math Reasoning Repositories",
-  "url": "https://arxiv.org/abs/2612.39009",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.39009v1",
+  "date": "2026-12-23",
   "authors": "Ehsan Rassekh"
  },
  {
   "title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software",
-  "url": "https://arxiv.org/abs/2612.38777",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.38777v1",
+  "date": "2026-12-23",
   "authors": "Julien Siebert"
  },
  {
   "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
-  "url": "https://arxiv.org/abs/2612.38770",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.38770v1",
+  "date": "2026-12-23",
   "authors": "Aayush Garg, Jordi Cabot, Renzo Degiovanni"
  },
  {
   "title": "How Multidimensional Support Environments Shape Students' Contributions in OSS Summer Programs",
-  "url": "https://arxiv.org/abs/2612.38707",
-  "date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2612.38707v1",
+  "date": "2026-12-23",
   "authors": "Xin Tan, Wenyu Deng, Yuxia Zhang et al."
- },
- {
-  "title": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study",
-  "url": "https://arxiv.org/abs/2612.38696",
-  "date": "2026-12-24",
-  "authors": "Ko Hamada, Sota Nakashima, Masanari Kondo et al."
- },
- {
-  "title": "Assessing ML Model and Dataset Sampling Practices against Systematic Review Guidelines",
-  "url": "https://arxiv.org/abs/2612.38640",
-  "date": "2026-12-24",
-  "authors": "Alexandra González, Quim Motger, Xavier Franch et al."
  }
 ]
