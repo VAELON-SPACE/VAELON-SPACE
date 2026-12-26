@@ -525,6 +525,27 @@
   .team-simple-list li strong{color:var(--ink);font-weight:600;}
   .team-page-note{margin-top:32px;font:400 14px/1.6 "Inter",sans-serif;color:var(--faint);max-width:620px;}
   .team-page-note a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px;}
+
+  /* ---------- team directory ---------- */
+  .team-page-head{max-width:none;}
+  .team-page-head h1{font-size:clamp(40px,6.5vw,88px);line-height:.95;max-width:14ch;}
+  .team-page-head p{margin-top:18px;color:var(--muted);font:400 16px/1.65 "Inter",sans-serif;}
+  .team-group{display:grid;grid-template-columns:minmax(180px,1fr) 3fr;gap:24px;border-top:1px solid var(--line);padding:8px 0;}
+  .team-group h2{font-size:24px;padding-top:20px;color:var(--muted);}
+  .team-group ul{list-style:none;margin:0;padding:0;}
+  .team-group li{display:grid;grid-template-columns:minmax(200px,2fr) 3fr;gap:24px;padding:22px 0;}
+  .team-group li+li{border-top:1px solid var(--line-soft);}
+  .team-group h3{font:600 19px/1.3 "Inter",sans-serif;text-transform:none;letter-spacing:0;}
+  .team-group span{display:block;margin-top:6px;color:var(--muted);font:500 13px/1.4 "Inter",sans-serif;}
+  .team-group p{color:#c7c9cb;font:400 15px/1.6 "Inter",sans-serif;}
+  .team-page-note{color:var(--muted);}
+  @media (max-width:860px){.team-group,.team-group li{grid-template-columns:1fr;gap:8px;}}
+
+  /* performance: no grain overlay, blur or native-scroll override */
+  body::after{display:none;}
+  header.nav.scrolled{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,5,5,.97);}
+  #scrollWrap{position:static;transform:none;will-change:auto;}
+  #scrollSpacer{display:none;}
 </style>
 </head>
 <body>
@@ -570,22 +591,45 @@
   <section class="section-pad-tight" id="team" style="padding-top:clamp(120px,14vw,168px);">
     <div class="wrap">
       <div class="team-page-head reveal">
-        <span class="eyebrow">Organization</span>
-        <h2 style="font-size:clamp(30px,4vw,52px);margin-top:14px;">Team</h2>
-        <p style="margin-top:16px;color:var(--muted);font:400 15px/1.65 'Inter',sans-serif;max-width:560px;">Vaelon Space is a small, hands-on team. Here's who's who and what each person actually works on.</p>
+        <h1>The people behind Vaelon Space</h1>
+        <p>A small, hands-on team. Here is who does what.</p>
       </div>
 
-      <ul class="team-simple-list reveal">
-        <li><strong>Viren Singh</strong> — leads engineering direction across propulsion, orbital systems, and autonomous research.</li>
-        <li><strong>Yui (ゆい)</strong> — oversees day-to-day operations and coordination across the engineering tracks.</li>
-        <li><strong>Hinata (陽向/陽日)</strong> — manages official email and outside communications.</li>
-        <li><strong>Sofia</strong> — runs social media and content coordination.</li>
-        <li><strong>Zǐhán (梓涵)</strong> — reviews code for security issues and accidental data exposure.</li>
-        <li><strong>Jashan Kumar</strong> — does a second pass reviewing code and project materials for security issues.</li>
-        <li><strong>Xu Ying (徐莹)</strong> — reviews license documentation and signs off on new licenses.</li>
-        <li><strong>Emi (えみ)</strong> — tracks project direction and handles misinformation about Vaelon.</li>
-        <li><strong>Hannah</strong> — reviews license terms and checks that users follow them.</li>
-      </ul>
+      <div class="team-dir">
+        <section class="team-group" aria-labelledby="g0">
+          <h2 id="g0">Leadership</h2>
+          <ul>
+            <li><div><h3>Viren Singh</h3><span>Founder &amp; CEO</span></div><p>Leads engineering direction across propulsion, orbital systems and autonomous research.</p></li>
+            <li><div><h3>Yui (ゆい)</h3><span>Head Manager</span></div><p>Oversees day-to-day operations and coordination across the engineering tracks.</p></li>
+          </ul>
+        </section>
+        <section class="team-group" aria-labelledby="g1">
+          <h2 id="g1">Engineering</h2>
+          <ul>
+            <li><div><h3>Preeti Kumari</h3><span>Frontend intern, Orvael</span></div><p>Works on the frontend of Orvael, the Vaelon Space AI chat assistant.</p></li>
+          </ul>
+        </section>
+        <section class="team-group" aria-labelledby="g2">
+          <h2 id="g2">Security</h2>
+          <ul>
+            <li><div><h3>Zǐhán (梓涵)</h3><span>Code security review</span></div><p>Reviews code for security issues and accidental data exposure.</p></li>
+            <li><div><h3>Jashan Kumar</h3><span>Second-pass review</span></div><p>Gives code and project materials a second security review.</p></li>
+          </ul>
+        </section>
+        <section class="team-group" aria-labelledby="g3">
+          <h2 id="g3">Licensing</h2>
+          <ul>
+            <li><div><h3>Aryan Singh</h3><span>License sign-off</span></div><p>Reviews license documentation and signs off on new licenses.</p></li>
+            <li><div><h3>Hannah</h3><span>License compliance</span></div><p>Reviews license terms and checks that users follow them.</p></li>
+          </ul>
+        </section>
+        <section class="team-group" aria-labelledby="g4">
+          <h2 id="g4">Communications</h2>
+          <ul>
+            <li><div><h3>Hinata (陽向/陽日)</h3><span>Email and outreach</span></div><p>Manages official email and outside communications.</p></li>
+          </ul>
+        </section>
+      </div>
 
       <p class="team-page-note reveal">Want more on what Viren specifically built? See the <a href="company.html">company dossier</a>.</p>
     </div>
@@ -695,7 +739,7 @@
 <script>
 (() => {
   // boot preloader — masks initial video/asset load
-  const SHOW_TIME = 2600;
+  const SHOW_TIME = 700;
   const finish = () => {
     document.body.classList.add('is-booted');
     const o = document.getElementById('bootOverlay');
@@ -735,72 +779,6 @@
   setInterval(tick, 1000);
 })();
 
-(() => {
-  // momentum smooth-scroll — content trails real scroll position with a heavy, eased drag
-  const wrap = document.getElementById('scrollWrap');
-  const spacer = document.getElementById('scrollSpacer');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!wrap || !spacer || reduceMotion) return;
-
-  document.documentElement.style.scrollBehavior = 'auto';
-
-  const EASE = 0.075; // lower = heavier / laggier drag
-  let current = window.scrollY;
-  let target = current;
-  let ticking = false;
-
-  const resize = () => { spacer.style.height = wrap.scrollHeight + 'px'; };
-  const ro = new ResizeObserver(resize);
-  ro.observe(wrap);
-  window.addEventListener('load', resize);
-  window.addEventListener('resize', resize);
-  resize();
-
-  window.addEventListener('scroll', () => { target = window.scrollY; }, { passive: true });
-
-  const loop = () => {
-    const delta = target - current;
-    current += delta * EASE;
-    if (Math.abs(delta) < 0.04) current = target;
-    wrap.style.transform = `translate3d(0, ${-current}px, 0)`;
-    requestAnimationFrame(loop);
-  };
-  requestAnimationFrame(loop);
-
-  // Because #scrollWrap is position:fixed and moved purely via CSS transform,
-  // it sits outside normal document flow — the browser's native "jump to #id"
-  // behaviour can't locate anchors inside it, so every in-page link (hero
-  // buttons, nav links, section rail, footer links) silently does nothing.
-  // Re-implement anchor scrolling manually: work out where the target section
-  // really sits (its position is unaffected by the transform, only its
-  // on-screen rect is), then drive the real scrollbar there.
-  const NAV_OFFSET = 88; // roughly the fixed header's height
-  const scrollToHash = (hash) => {
-    if (!hash || hash === '#') return false;
-    const targetEl = document.querySelector(hash);
-    if (!targetEl) return false;
-    const rect = targetEl.getBoundingClientRect();
-    const trueTop = rect.top + current; // undo the current visual offset
-    const y = Math.max(0, trueTop - NAV_OFFSET);
-    target = y;
-    window.scrollTo({ top: y, behavior: reduceMotion ? 'auto' : 'smooth' });
-    return true;
-  };
-
-  document.querySelectorAll('a[href^="#"]').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      const hash = a.getAttribute('href');
-      if (scrollToHash(hash)) {
-        e.preventDefault();
-        history.pushState(null, '', hash);
-      }
-    });
-  });
-
-  if (window.location.hash) {
-    window.addEventListener('load', () => scrollToHash(window.location.hash));
-  }
-})();
 
 (() => {
   // scroll progress + nav background
