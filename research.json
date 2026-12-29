@@ -1,74 +1,74 @@
 [
  {
-  "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
-  "url": "https://arxiv.org/abs/2612.41320v1",
-  "date": "2026-12-24",
-  "authors": "Lang Hong Nguyet Anh, Ho Viet Duc Luong"
+  "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+  "url": "https://arxiv.org/abs/2612.45209v1",
+  "date": "2026-12-28",
+  "authors": "Gopi Balasingam"
  },
  {
-  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "url": "https://arxiv.org/abs/2612.41291v1",
-  "date": "2026-12-24",
-  "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang et al."
+  "title": "Mostly Stable: On the Health and Evolution of the 28 Year Old R Ecosystem",
+  "url": "https://arxiv.org/abs/2612.45205v1",
+  "date": "2026-12-28",
+  "authors": "Florian Sihler, Oliver Gerstl, Thomas Schöller et al."
  },
  {
-  "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
-  "url": "https://arxiv.org/abs/2612.41219v1",
-  "date": "2026-12-24",
-  "authors": "Xuewei Chen, Gou Tan, Pengfei Chen"
+  "title": "Do We Need All the Logs? Trace-Guided Pruning for Scalable Microservice Root Cause Analysis",
+  "url": "https://arxiv.org/abs/2612.45127v1",
+  "date": "2026-12-28",
+  "authors": "Ying Song, Yuqing Wang, Mika Mäntylä"
  },
  {
-  "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-  "url": "https://arxiv.org/abs/2612.41217v1",
-  "date": "2026-12-24",
-  "authors": "Igor Santos-Grueiro"
+  "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+  "url": "https://arxiv.org/abs/2612.45092v1",
+  "date": "2026-12-28",
+  "authors": "Xuning He, Zibin Feng, Qingyuan Shi et al."
  },
  {
-  "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding",
-  "url": "https://arxiv.org/abs/2612.41096v1",
-  "date": "2026-12-24",
-  "authors": "Adam Alami, Waleed Abdeen, Abhishek Tiwari"
+  "title": "A Framework for Assessing Agentic Software Development Environments",
+  "url": "https://arxiv.org/abs/2612.44951v1",
+  "date": "2026-12-28",
+  "authors": "Alfonso Fuggetta, Damian Andrew Tamburri"
  },
  {
-  "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
-  "url": "https://arxiv.org/abs/2612.41014v1",
-  "date": "2026-12-24",
-  "authors": "Xiaoyu Li, Penghao Jiang, Bokang Zeng et al."
+  "title": "Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL",
+  "url": "https://arxiv.org/abs/2612.44904v1",
+  "date": "2026-12-28",
+  "authors": "Tjark Weber"
  },
  {
-  "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
-  "url": "https://arxiv.org/abs/2612.40978v1",
-  "date": "2026-12-24",
-  "authors": "Pengwei Xing"
+  "title": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
+  "url": "https://arxiv.org/abs/2612.44815v1",
+  "date": "2026-12-28",
+  "authors": "Xikai Yan, Chenxi Lin, Xiaolin Sun et al."
  },
  {
-  "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
-  "url": "https://arxiv.org/abs/2612.40769v1",
-  "date": "2026-12-24",
-  "authors": "Yiwu Qiu"
+  "title": "KíLín: An Open Framework for Private AI Assistants",
+  "url": "https://arxiv.org/abs/2612.44695v1",
+  "date": "2026-12-28",
+  "authors": "Iok-uí Tiunn, Anoop C. Patil, Sreekanth K. Manikandan et al."
  },
  {
-  "title": "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking",
-  "url": "https://arxiv.org/abs/2612.40696v1",
-  "date": "2026-12-24",
-  "authors": "Kaixuan Li, Yixiang Chen"
+  "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+  "url": "https://arxiv.org/abs/2612.44623v1",
+  "date": "2026-12-28",
+  "authors": "Jincheng Wang, Min Zheng"
  },
  {
-  "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions",
-  "url": "https://arxiv.org/abs/2612.40537v1",
-  "date": "2026-12-24",
-  "authors": "Samra Mehboob, Yannic Noller"
+  "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+  "url": "https://arxiv.org/abs/2612.44359v1",
+  "date": "2026-12-28",
+  "authors": "Xuanwang Zhang, Yuteng Han, Xinyu Liu et al."
  },
  {
-  "title": "The Impact of the MIT + NO CLAUDE License",
-  "url": "https://arxiv.org/abs/2612.40448v1",
-  "date": "2026-12-24",
-  "authors": "Genliang Zhu, Ziyuan Wang, Xiaobo Chen et al."
+  "title": "Human-LLM Boundaries in Business Application Generation: How LLMs Fill Decisions the Specification Leaves Open",
+  "url": "https://arxiv.org/abs/2612.44328v1",
+  "date": "2026-12-28",
+  "authors": "Yuya Tsujimoto"
  },
  {
-  "title": "An Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64",
-  "url": "https://arxiv.org/abs/2612.40406v1",
-  "date": "2026-12-24",
-  "authors": "Stephan M. Günther"
+  "title": "Overview of the FinReason Cup 2026 Task 3: Financial Audit Verification",
+  "url": "https://arxiv.org/abs/2612.44260v1",
+  "date": "2026-12-28",
+  "authors": "Yan Wang, Zhuohan Xie, Yuechen Jiang et al."
  }
 ]
