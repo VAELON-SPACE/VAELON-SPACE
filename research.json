@@ -1,74 +1,74 @@
 [
  {
-  "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
-  "url": "https://arxiv.org/abs/2612.45209v1",
-  "date": "2026-12-28",
-  "authors": "Gopi Balasingam"
+  "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+  "url": "https://arxiv.org/abs/2612.47034v1",
+  "date": "2026-12-29",
+  "authors": "Chamara Vishwajith, Viranga Weerabandara, Kavindu Rathnayaka et al."
  },
  {
-  "title": "Mostly Stable: On the Health and Evolution of the 28 Year Old R Ecosystem",
-  "url": "https://arxiv.org/abs/2612.45205v1",
-  "date": "2026-12-28",
-  "authors": "Florian Sihler, Oliver Gerstl, Thomas Schöller et al."
+  "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution",
+  "url": "https://arxiv.org/abs/2612.46986v1",
+  "date": "2026-12-29",
+  "authors": "Fulun Ye, Jiongchi Yu, Kai Huang et al."
  },
  {
-  "title": "Do We Need All the Logs? Trace-Guided Pruning for Scalable Microservice Root Cause Analysis",
-  "url": "https://arxiv.org/abs/2612.45127v1",
-  "date": "2026-12-28",
-  "authors": "Ying Song, Yuqing Wang, Mika Mäntylä"
+  "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+  "url": "https://arxiv.org/abs/2612.46964v1",
+  "date": "2026-12-29",
+  "authors": "Mengjie Ren, Guozhao Mo, Xingyu Li et al."
  },
  {
-  "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
-  "url": "https://arxiv.org/abs/2612.45092v1",
-  "date": "2026-12-28",
-  "authors": "Xuning He, Zibin Feng, Qingyuan Shi et al."
+  "title": "Language-Based Partition Testing",
+  "url": "https://arxiv.org/abs/2612.46945v1",
+  "date": "2026-12-29",
+  "authors": "José Antonio Zamudio Amaya, Lukas Krodinger, Gordon Fraser et al."
  },
  {
-  "title": "A Framework for Assessing Agentic Software Development Environments",
-  "url": "https://arxiv.org/abs/2612.44951v1",
-  "date": "2026-12-28",
-  "authors": "Alfonso Fuggetta, Damian Andrew Tamburri"
+  "title": "InStep: Inline Non-intrusive Step Token for Error Prediction",
+  "url": "https://arxiv.org/abs/2612.46940v1",
+  "date": "2026-12-29",
+  "authors": "Djalil Chikhi, Amal Zouaq"
  },
  {
-  "title": "Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL",
-  "url": "https://arxiv.org/abs/2612.44904v1",
-  "date": "2026-12-28",
-  "authors": "Tjark Weber"
+  "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+  "url": "https://arxiv.org/abs/2612.46899v1",
+  "date": "2026-12-29",
+  "authors": "Jingxian Shuai, Xiaobin Tan, Qirui Chen et al."
  },
  {
-  "title": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
-  "url": "https://arxiv.org/abs/2612.44815v1",
-  "date": "2026-12-28",
-  "authors": "Xikai Yan, Chenxi Lin, Xiaolin Sun et al."
+  "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+  "url": "https://arxiv.org/abs/2612.46785v1",
+  "date": "2026-12-29",
+  "authors": "Yang Liu, Junhao Hu, Hongyan Chen et al."
  },
  {
-  "title": "KíLín: An Open Framework for Private AI Assistants",
-  "url": "https://arxiv.org/abs/2612.44695v1",
-  "date": "2026-12-28",
-  "authors": "Iok-uí Tiunn, Anoop C. Patil, Sreekanth K. Manikandan et al."
+  "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+  "url": "https://arxiv.org/abs/2612.46686v1",
+  "date": "2026-12-29",
+  "authors": "Shuyang Xie, Shuxiao Xie, Dezhi Ran et al."
  },
  {
-  "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-  "url": "https://arxiv.org/abs/2612.44623v1",
-  "date": "2026-12-28",
-  "authors": "Jincheng Wang, Min Zheng"
+  "title": "Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules",
+  "url": "https://arxiv.org/abs/2612.46653v1",
+  "date": "2026-12-29",
+  "authors": "Sudaroli Dhananjeyan"
  },
  {
-  "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-  "url": "https://arxiv.org/abs/2612.44359v1",
-  "date": "2026-12-28",
-  "authors": "Xuanwang Zhang, Yuteng Han, Xinyu Liu et al."
+  "title": "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem",
+  "url": "https://arxiv.org/abs/2612.46586v1",
+  "date": "2026-12-29",
+  "authors": "Daniel Ogenrwot, Woojoong Kim, John Businge"
  },
  {
-  "title": "Human-LLM Boundaries in Business Application Generation: How LLMs Fill Decisions the Specification Leaves Open",
-  "url": "https://arxiv.org/abs/2612.44328v1",
-  "date": "2026-12-28",
-  "authors": "Yuya Tsujimoto"
+  "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+  "url": "https://arxiv.org/abs/2612.46545v1",
+  "date": "2026-12-29",
+  "authors": "Zhiyu Shen, Wujun Shi, Jiyuan Liu et al."
  },
  {
-  "title": "Overview of the FinReason Cup 2026 Task 3: Financial Audit Verification",
-  "url": "https://arxiv.org/abs/2612.44260v1",
-  "date": "2026-12-28",
-  "authors": "Yan Wang, Zhuohan Xie, Yuechen Jiang et al."
+  "title": "Task-Aware Embedding Sanitization for Utility Preservation and Reduced Record Linkage",
+  "url": "https://arxiv.org/abs/2612.46544v1",
+  "date": "2026-12-29",
+  "authors": "Dimitrios P. Panagoulias, Evangelia-Aikaterini Tsichrintzi, Stamatios Theocharis et al."
  }
 ]
