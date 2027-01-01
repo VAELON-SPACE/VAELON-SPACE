@@ -1,74 +1,74 @@
 [
  {
-  "title": "Threat Protection Configuration for AI-Assisted Programming",
-  "url": "https://arxiv.org/abs/2612.49152v1",
-  "date": "2026-12-30",
-  "authors": "Chao Zhang, Abe Davis"
+  "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+  "url": "https://arxiv.org/abs/2612.51150v1",
+  "date": "2026-12-31",
+  "authors": "Ruiyang Huang, Chenxi Wang, Lei Wei et al."
  },
  {
-  "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
-  "url": "https://arxiv.org/abs/2612.49132v1",
-  "date": "2026-12-30",
-  "authors": "Aditi Patodiya"
+  "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
+  "url": "https://arxiv.org/abs/2612.51015v1",
+  "date": "2026-12-31",
+  "authors": "Tiancheng Ma, Sheikh Md. Mushfiqur Rahman, Nasir U. Eisty"
  },
  {
-  "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-  "url": "https://arxiv.org/abs/2612.49125v1",
-  "date": "2026-12-30",
-  "authors": "Renwei Deng, Yang He, Linyi Li"
+  "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+  "url": "https://arxiv.org/abs/2612.50997v1",
+  "date": "2026-12-31",
+  "authors": "Animesh Shaw"
  },
  {
-  "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
-  "url": "https://arxiv.org/abs/2612.49058v1",
-  "date": "2026-12-30",
-  "authors": "Aditi Patodiya"
+  "title": "VRAgent: Dependency-Guided Interaction Plan Generation and Execution for Automated VR Testing",
+  "url": "https://arxiv.org/abs/2612.50995v1",
+  "date": "2026-12-31",
+  "authors": "Jingwen Wu, Zhengyang Zhu, Hong-Ning Dai et al."
  },
  {
-  "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-  "url": "https://arxiv.org/abs/2612.49042v1",
-  "date": "2026-12-30",
-  "authors": "Zihan Chen, Di Zhu, Zixuan Li et al."
+  "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+  "url": "https://arxiv.org/abs/2612.50941v1",
+  "date": "2026-12-31",
+  "authors": "Dingjie Song, Yaoyao Qian, Lichao Sun et al."
  },
  {
-  "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-  "url": "https://arxiv.org/abs/2612.48987v1",
-  "date": "2026-12-30",
-  "authors": "Weijun Zeng, Jiani Li"
+  "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+  "url": "https://arxiv.org/abs/2612.50929v1",
+  "date": "2026-12-31",
+  "authors": "Fujie Zhou, Yang Wang, Lyuye Zhang et al."
  },
  {
-  "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-  "url": "https://arxiv.org/abs/2612.48948v1",
-  "date": "2026-12-30",
-  "authors": "Yiming Liu, Ziyue Zhang, Kepeng Zhou et al."
+  "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+  "url": "https://arxiv.org/abs/2612.50907v1",
+  "date": "2026-12-31",
+  "authors": "Fang Niu, Leqi Zheng, Siyu Lin et al."
  },
  {
-  "title": "NL2QConfig: Translating Non-Functional Requirements into Quantum Settings",
-  "url": "https://arxiv.org/abs/2612.48808v1",
-  "date": "2026-12-30",
-  "authors": "Joseph Bronyah, Nasir Eisty"
+  "title": "SWE-Unship: When Passing Tests Should Fail",
+  "url": "https://arxiv.org/abs/2612.50871v1",
+  "date": "2026-12-31",
+  "authors": "Leqi Zheng, Fang Niu, Yichen Gong et al."
  },
  {
-  "title": "CraneGuard: A Geometric Interference and Clearance Analysis Tool for Multi-Crane Operations on Constrained Construction Sites",
-  "url": "https://arxiv.org/abs/2612.48267v1",
-  "date": "2026-12-30",
-  "authors": "Kingsley Ofori"
+  "title": "What Counts as One Fix? Shared Upgrade Work and What a Patching Budget Covers",
+  "url": "https://arxiv.org/abs/2612.50863v1",
+  "date": "2026-12-31",
+  "authors": "Artur Zięba-Kozarzewski"
  },
  {
-  "title": "An Empirical Study of Architectural Violation Detection: The Effects of Rule Semantics, Finding Attribution, and Configuration Sensitivity",
-  "url": "https://arxiv.org/abs/2612.48244v1",
-  "date": "2026-12-30",
-  "authors": "Farid Feyzi"
+  "title": "Midcourse Sentinel: Selective Cancellation and Delivery Control in Agent Workflows",
+  "url": "https://arxiv.org/abs/2612.50768v1",
+  "date": "2026-12-31",
+  "authors": "Rohan Patnaik"
  },
  {
-  "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
-  "url": "https://arxiv.org/abs/2612.48064v1",
-  "date": "2026-12-30",
-  "authors": "Jiapeng Li"
+  "title": "What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation",
+  "url": "https://arxiv.org/abs/2612.50666v1",
+  "date": "2026-12-31",
+  "authors": "Yuning Jiang, Xinzhe Chen, Jianguo Ding"
  },
  {
-  "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
-  "url": "https://arxiv.org/abs/2612.48057v1",
-  "date": "2026-12-30",
-  "authors": "Viet-Cuong Huynh, Han Vu, Phat Nguyen et al."
+  "title": "RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.50659v1",
+  "date": "2026-12-31",
+  "authors": "Junji Yu, Dong Wang, Shuochuan Li et al."
  }
 ]
